@@ -1,0 +1,14 @@
+{
+  "--install --add-users --sample-budget` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users --sample-budget` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  "` adds the budgeting step pack @webship-js/actual-budget-steps, the account and a first feature to the server's tests; `--run` runs the suite.": "` يضيف حزمة خطوات الميزانية @webship-js/actual-budget-steps والحساب وأول ميزة إلى اختبارات الخادم؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "` runs another release.": "` يشغّل إصدارًا آخر.",
+  "` says where the app is; `--files` lists the budget files, `--info` the release, `--release": "` يبيّن مكان التطبيق؛ و`--files` يسرد ملفات الميزانية، و`--info` الإصدار، و`--release",
+  "` switches it, `--sample-budget` makes the sample, `--add-users` / `--cancel-users` the password.": "` يبدّله، و`--sample-budget` ينشئ الميزانية النموذجية، و`--add-users` / `--cancel-users` لكلمة المرور.",
+  "`--add-users` sets the server password (the workspace's; the server has one password, the account administrator), `--sample-budget` makes the made-up sample budget \"Household Sample\", `--release": "`--add-users` يضبط كلمة مرور الخادم (كلمة مرور مساحة العمل؛ للخادم كلمة مرور واحدة، للحساب administrator)، و`--sample-budget` ينشئ الميزانية النموذجية المختلقة \"Household Sample\"، و`--release",
+  "`bash cmd-tools-actual-budget.sh": "`bash cmd-tools-actual-budget.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "A budget server is built with `bash cmd-actual-budget-project.sh": "يُبنى خادم الميزانية بالأمر `bash cmd-actual-budget-project.sh",
+  "a generic project with no database (1 GB) that runs the sync server from npm (it serves the web app) behind a small front of the step pack, at https://": "مشروع عام بلا قاعدة بيانات (1 غيغابايت) يشغّل خادم المزامنة من npm (وهو يقدّم تطبيق الويب) خلف واجهة صغيرة من حزمة الخطوات، على https://",
+  "Budget server": "خادم الميزانية",
+  "A budget server builder (Actual Budget, a personal finance app), its check tool, and the budgeting step pack in its tests": "منشئ خادم ميزانية (Actual Budget، تطبيق للمالية الشخصية)، وأداة فحصه، وحزمة خطوات الميزانية في اختباراته"
+}
