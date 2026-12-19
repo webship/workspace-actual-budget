@@ -1,0 +1,111 @@
+{
+  "name": "@webship.co/workspace-actual-budget",
+  "version": "1.0.0",
+  "description": "The budgeting app for Webship Workspace: the budget server builder (`cmd-actual-budget-project.sh`: Actual Budget, the open-source personal finance app, its sync server from npm, its password and a made-up sample budget), its check tool (`cmd-tools-actual-budget.sh`: where the app is, the budget files, the release of the server and another one, the sample budget, the password), the budgeting step pack wired into the server's tests, and its AI items in their folders: two agents, a skill, a command and two prompts.",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "license": "ISC",
+  "funding": {
+    "type": "individual",
+    "url": "https://webship.co/sponsor"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/webship/workspace-actual-budget.git"
+  },
+  "files": [
+    "dist/src",
+    "ai",
+    "commands",
+    "features",
+    "scripts",
+    "testing",
+    "README.md",
+    "i18n",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "i18n": "node ${WORKSPACE_APP:-node_modules/@webship.co/workspace/core/workspace-app}/i18n-extract.mts --dir ."
+  },
+  "workspacePlugin": {
+    "name": "actual-budget",
+    "label": "Budget server",
+    "summary": "A budget server builder (Actual Budget, a personal finance app), its check tool, and the budgeting step pack in its tests",
+    "needs": [
+      [
+        "dev",
+        "test",
+        "sandboxes",
+        "demos"
+      ],
+      "ai-agents",
+      "ai-skills",
+      "ai-commands",
+      "ai-prompts"
+    ],
+    "commands": {
+      "types": [
+        "sites"
+      ],
+      "workspaces": [
+        "dev",
+        "test",
+        "sandboxes",
+        "demos"
+      ],
+      "files": [
+        "commands/cmd-actual-budget-project.sh",
+        "commands/cmd-tools-actual-budget.sh"
+      ]
+    },
+    "scripts": {
+      "functions": [
+        "scripts/functions/fun-actual-budget.sh"
+      ],
+      "args": [
+        "scripts/args/arg-actual-budget.sh",
+        "scripts/args/arg-actual-budget-tool.sh"
+      ],
+      "machine": [
+        "testing/site.feature"
+      ]
+    },
+    "ai": {
+      "agents": [
+        "ai/agents/actual-budget-site-builder.md",
+        "ai/agents/actual-budget-tester.md"
+      ],
+      "skills": [
+        "ai/skills/actual-budget-scenarios"
+      ],
+      "commands": [
+        "ai/commands/actual-budget-test.md"
+      ],
+      "prompts": [
+        "ai/prompts/actual-budget-build-and-test.md",
+        "ai/prompts/actual-budget-month-recipes.md"
+      ]
+    },
+    "features": [
+      "features/actual-budget.feature"
+    ],
+    "translations": {
+      "ar": "i18n/ar.json"
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@webship.co/workspace-plugin-api": "^1.0.16",
+    "typescript": "^5.9.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
