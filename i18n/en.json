@@ -1,0 +1,12 @@
+[
+  "--install --add-users --sample-budget` from a sites folder (dev, test, sandboxes, demos):",
+  "` adds the budgeting step pack @webship-js/actual-budget-steps, the account and a first feature to the server's tests; `--run` runs the suite.",
+  "` runs another release.",
+  "` says where the app is; `--files` lists the budget files, `--info` the release, `--release",
+  "` switches it, `--sample-budget` makes the sample, `--add-users` / `--cancel-users` the password.",
+  "`--add-users` sets the server password (the workspace's; the server has one password, the account administrator), `--sample-budget` makes the made-up sample budget \"Household Sample\", `--release",
+  "`bash cmd-tools-actual-budget.sh",
+  "`bash cmd-tools-testing.sh",
+  "A budget server is built with `bash cmd-actual-budget-project.sh",
+  "a generic project with no database (1 GB) that runs the sync server from npm (it serves the web app) behind a small front of the step pack, at https://"
+]
